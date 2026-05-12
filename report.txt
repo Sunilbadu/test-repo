@@ -1,0 +1,4 @@
+Plotted to 'C:\Users\Lenovo\Desktop\kicad\one1\day one robo'\heart\heart-B_Cu.svg'.
+Plotted to 'C:\Users\Lenovo\Desktop\kicad\one1\day one robo'\heart\heart-Edge_Cuts.svg'.
+Info: Done.
+Info: Done.
